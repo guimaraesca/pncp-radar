@@ -1,21 +1,10 @@
 PORTAL: PNCP (Portal Nacional de Contratações Públicas)
 ÓRGÃO CONTRATANTE: DEFENSORIA PUBLICA DO ESTADO DO PARA (Belém/PA)
 MODALIDADE: Pregão - Eletrônico
-OBJETO DA CONTRATAÇÃO: Registro de Preços para eventual contratação de plataforma híbrida de atendimento
-através do canal de comunicação WhatsApp e Web, na modalidade SaaS (Software Como Serviço,
-compreendendo serviços de instalação, configuração, testes, serviços de manutenção corretiva,
-envolvendo integração via API ou WebService de envio de mensagens com os sistemas legados, serviço de
-automação de fluxos por agentes virtuais, serviço de atendimento via chatbots com Inteligência Artificial
-(IA) Generativa, acompanhados de automação de atendimentos, integração e suporte a ferramenta de
-service desk GLPI (Gestionnaire Libre de Parc Informatique – Gestão Livre de Parque de Informática) já
-implantada nesta Defensoria Pública e serviço sob demanda para customização da solução, destinados a
-Central de Atendimento aos cidadãos que buscam a Defensoria Pública do Estado do Pará - DPE.
-VALOR ESTIMADO: R$ 12.397.966,50
-PRAZO PARA PROPOSTAS: 2026-12-15T10:00
+OBJETO DA CONTRATAÇÃO: Registro de Preços para eventual contratação de plataforma híbrida de atendimento através do canal de comunicação WhatsApp e Web, na modalidade de licenciamento de uso com serviços gerenciados, executada na infraestrutura da CONTRATANTE (on-premise), compreendendo serviços de instalação, configuração, testes, serviços de manutenção corretiva, envolvendo integração via API ou WebService de envio de mensagens com os sistemas legados, serviço de automação de fluxos por agentes virtuais, serviço de atendimento via chatbots com Inteligência Artificial (IA) Generativa, acompanhados de automação de atendimentos, integração e suporte a ferramenta de service desk GLPI (Gestionnaire Libre de Parc Informatique – Gestão Livre de Parque de Informática) já implantada nesta Defensoria Pública e serviço sob demanda para customização da solução, destinados a Central de Atendimento aos cidadãos que buscam a Defensoria Pública do Estado do Pará - DPE
+VALOR ESTIMADO: R$ 12.313.352,08
+PRAZO PARA PROPOSTAS: 2026-12-17T10:00
 LINK OFICIAL: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92598905000012026
-BASE LOGÍSTICA COMPATÍVEL: Remoto (Fora do Raio)
-SELO LOGÍSTICO: [VIABILIDADE: 100% REMOTO]
-DISTÂNCIA ESTIMADA DA BASE: 999 km
 
 DADOS COMPLETOS EM JSON:
 {
@@ -24,17 +13,17 @@ DADOS COMPLETOS EM JSON:
   "sequencialCompra": 32,
   "numeroCompra": "1",
   "processo": "1",
-  "objetoCompra": "Registro de Preços para eventual contratação de plataforma híbrida de atendimento\natravés do canal de comunicação WhatsApp e Web, na modalidade SaaS (Software Como Serviço,\ncompreendendo serviços de instalação, configuração, testes, serviços de manutenção corretiva,\nenvolvendo integração via API ou WebService de envio de mensagens com os sistemas legados, serviço de\nautomação de fluxos por agentes virtuais, serviço de atendimento via chatbots com Inteligência Artificial\n(IA) Generativa, acompanhados de automação de atendimentos, integração e suporte a ferramenta de\nservice desk GLPI (Gestionnaire Libre de Parc Informatique – Gestão Livre de Parque de Informática) já\nimplantada nesta Defensoria Pública e serviço sob demanda para customização da solução, destinados a\nCentral de Atendimento aos cidadãos que buscam a Defensoria Pública do Estado do Pará - DPE.",
+  "objetoCompra": "Registro de Preços para eventual contratação de plataforma híbrida de atendimento através do canal de comunicação WhatsApp e Web, na modalidade de licenciamento de uso com serviços gerenciados, executada na infraestrutura da CONTRATANTE (on-premise), compreendendo serviços de instalação, configuração, testes, serviços de manutenção corretiva, envolvendo integração via API ou WebService de envio de mensagens com os sistemas legados, serviço de automação de fluxos por agentes virtuais, serviço de atendimento via chatbots com Inteligência Artificial (IA) Generativa, acompanhados de automação de atendimentos, integração e suporte a ferramenta de service desk GLPI (Gestionnaire Libre de Parc Informatique – Gestão Livre de Parque de Informática) já implantada nesta Defensoria Pública e serviço sob demanda para customização da solução, destinados a Central de Atendimento aos cidadãos que buscam a Defensoria Pública do Estado do Pará - DPE",
   "informacaoComplementar": "1.2.\tA licitação será realizada em grupo único, formados por 12 itens, conforme tabela constante no Termo de Referência, devendo o licitante oferecer proposta para todos os itens que o compõem.",
   "modalidadeId": 6,
   "modalidadeNome": "Pregão - Eletrônico",
   "modoDisputaNome": "Aberto",
   "situacaoCompraNome": "Divulgada no PNCP",
-  "valorTotalEstimado": 12397966.5,
+  "valorTotalEstimado": 12313352.08,
   "valorTotalHomologado": null,
   "dataPublicacaoPncp": "2026-09-28T10:24:18.231337",
-  "dataAberturaProposta": "2026-11-26T09:00",
-  "dataEncerramentoProposta": "2026-12-15T10:00",
+  "dataAberturaProposta": "2026-12-01T09:00",
+  "dataEncerramentoProposta": "2026-12-17T10:00",
   "orgaoEntidade": {
     "cnpj": "34639526000138",
     "razaoSocial": "DEFENSORIA PUBLICA DO ESTADO DO PARA",
