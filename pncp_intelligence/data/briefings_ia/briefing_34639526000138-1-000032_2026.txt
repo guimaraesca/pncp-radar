@@ -3,67 +3,40 @@ PORTAL: PNCP (Portal Nacional de Contratações Públicas)
 MODALIDADE: Pregão - Eletrônico
 OBJETO DA CONTRATAÇÃO: Registro de Preços para eventual contratação de plataforma híbrida de atendimento através do canal de comunicação WhatsApp e Web, na modalidade de licenciamento de uso com serviços gerenciados, executada na infraestrutura da CONTRATANTE (on-premise), compreendendo serviços de instalação, configuração, testes, serviços de manutenção corretiva, envolvendo integração via API ou WebService de envio de mensagens com os sistemas legados, serviço de automação de fluxos por agentes virtuais, serviço de atendimento via chatbots com Inteligência Artificial (IA) Generativa, acompanhados de automação de atendimentos, integração e suporte a ferramenta de service desk GLPI (Gestionnaire Libre de Parc Informatique – Gestão Livre de Parque de Informática) já implantada nesta Defensoria Pública e serviço sob demanda para customização da solução, destinados a Central de Atendimento aos cidadãos que buscam a Defensoria Pública do Estado do Pará - DPE
 VALOR ESTIMADO: R$ 12.313.352,08
-PRAZO PARA PROPOSTAS: 2026-12-17T10:00:00
+PRAZO PARA PROPOSTAS: 2026-12-17T10:00
 LINK OFICIAL: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92598905000012026
 
 DADOS COMPLETOS EM JSON:
 {
-  "amparoLegal": {
-    "codigo": 1,
-    "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
-    "nome": "Lei 14.133/2021, Art. 28, I"
-  },
+  "numeroControlePNCP": "34639526000138-1-000032/2026",
   "anoCompra": 2026,
-  "dataAberturaProposta": "2026-12-01T09:00:00",
-  "dataAtualizacao": "2026-11-30T12:49:23",
-  "dataAtualizacaoGlobal": "2026-11-30T12:49:23",
-  "dataEncerramentoProposta": "2026-12-17T10:00:00",
-  "dataInclusao": "2026-09-28T10:24:18",
-  "dataPublicacaoPncp": "2026-09-28T10:24:18",
-  "emendaParlamentar": null,
-  "fontesOrcamentarias": [
-    {
-      "codigo": 3,
-      "nome": "Estadual",
-      "descricao": "Recurso orçamentário estadual disponível e devidamente vinculado à despesa que será realizada.",
-      "dataInclusao": "2026-09-28T10:24:18"
-    }
-  ],
+  "sequencialCompra": 32,
+  "numeroCompra": "1",
+  "processo": "1",
+  "objetoCompra": "Registro de Preços para eventual contratação de plataforma híbrida de atendimento através do canal de comunicação WhatsApp e Web, na modalidade de licenciamento de uso com serviços gerenciados, executada na infraestrutura da CONTRATANTE (on-premise), compreendendo serviços de instalação, configuração, testes, serviços de manutenção corretiva, envolvendo integração via API ou WebService de envio de mensagens com os sistemas legados, serviço de automação de fluxos por agentes virtuais, serviço de atendimento via chatbots com Inteligência Artificial (IA) Generativa, acompanhados de automação de atendimentos, integração e suporte a ferramenta de service desk GLPI (Gestionnaire Libre de Parc Informatique – Gestão Livre de Parque de Informática) já implantada nesta Defensoria Pública e serviço sob demanda para customização da solução, destinados a Central de Atendimento aos cidadãos que buscam a Defensoria Pública do Estado do Pará - DPE",
   "informacaoComplementar": "1.2.\tA licitação será realizada em grupo único, formados por 12 itens, conforme tabela constante no Termo de Referência, devendo o licitante oferecer proposta para todos os itens que o compõem.",
-  "justificativaPresencial": null,
-  "linkProcessoEletronico": "https://sei.defensoria.pa.def.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=5619",
-  "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92598905000012026",
   "modalidadeId": 6,
   "modalidadeNome": "Pregão - Eletrônico",
-  "modoDisputaId": 1,
   "modoDisputaNome": "Aberto",
-  "numeroCompra": "1",
-  "numeroControlePNCP": "34639526000138-1-000032/2026",
-  "objetoCompra": "Registro de Preços para eventual contratação de plataforma híbrida de atendimento através do canal de comunicação WhatsApp e Web, na modalidade de licenciamento de uso com serviços gerenciados, executada na infraestrutura da CONTRATANTE (on-premise), compreendendo serviços de instalação, configuração, testes, serviços de manutenção corretiva, envolvendo integração via API ou WebService de envio de mensagens com os sistemas legados, serviço de automação de fluxos por agentes virtuais, serviço de atendimento via chatbots com Inteligência Artificial (IA) Generativa, acompanhados de automação de atendimentos, integração e suporte a ferramenta de service desk GLPI (Gestionnaire Libre de Parc Informatique – Gestão Livre de Parque de Informática) já implantada nesta Defensoria Pública e serviço sob demanda para customização da solução, destinados a Central de Atendimento aos cidadãos que buscam a Defensoria Pública do Estado do Pará - DPE",
+  "situacaoCompraNome": "Divulgada no PNCP",
+  "valorTotalEstimado": 12313352.08,
+  "valorTotalHomologado": null,
+  "dataPublicacaoPncp": "2026-09-28T10:24:18.231337",
+  "dataAberturaProposta": "2026-12-01T09:00",
+  "dataEncerramentoProposta": "2026-12-17T10:00",
   "orgaoEntidade": {
     "cnpj": "34639526000138",
+    "razaoSocial": "DEFENSORIA PUBLICA DO ESTADO DO PARA",
     "esferaId": "E",
-    "poderId": "E",
-    "razaoSocial": "DEFENSORIA PUBLICA DO ESTADO DO PARA"
+    "poderId": "E"
   },
-  "orgaoSubRogado": null,
-  "processo": "20260001463",
-  "sequencialCompra": 32,
-  "situacaoCompraId": 1,
-  "situacaoCompraNome": "Divulgada no PNCP",
-  "srp": true,
-  "tipoInstrumentoConvocatorioCodigo": 1,
-  "tipoInstrumentoConvocatorioNome": "Edital",
   "unidadeOrgao": {
-    "codigoIbge": "1501402",
-    "codigoUnidade": "925989",
+    "ufSigla": "PA",
     "municipioNome": "Belém",
-    "nomeUnidade": "EPA - DEFENSORIA PÚBLICA DO PARÁ",
-    "ufNome": "Pará",
-    "ufSigla": "PA"
+    "codigoUnidade": "925989",
+    "nomeUnidade": "EPA - DEFENSORIA PÚBLICA DO PARÁ"
   },
-  "unidadeSubRogada": null,
-  "usuarioNome": "Compras.gov.br",
-  "valorTotalEstimado": 12313352.08,
-  "valorTotalHomologado": null
+  "srp": true,
+  "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92598905000012026",
+  "linkProcessoEletronico": "https://sei.defensoria.pa.def.br/sei/controlador.php?acao=procedimento_trabalhar&id_procedimento=5619"
 }
