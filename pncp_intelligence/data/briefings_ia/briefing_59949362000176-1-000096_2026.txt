@@ -3,7 +3,7 @@ PORTAL: PNCP (Portal Nacional de Contratações Públicas)
 MODALIDADE: Pregão - Eletrônico
 OBJETO DA CONTRATAÇÃO: Registro de Preços para a contratação de serviço de segurança da informação
 VALOR ESTIMADO: R$ 69.299.261,46
-PRAZO PARA PROPOSTAS: 2027-01-07T10:00
+PRAZO PARA PROPOSTAS: 2027-01-07T10:00:00
 LINK OFICIAL: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09002905000792026
 BASE LOGÍSTICA COMPATÍVEL: São Paulo (0 km (Base Central))
 SELO LOGÍSTICO: [BASE DIRETA: SÃO PAULO/SP]
@@ -11,35 +11,62 @@ DISTÂNCIA ESTIMADA DA BASE: 0 km
 
 DADOS COMPLETOS EM JSON:
 {
-  "numeroControlePNCP": "59949362000176-1-000096/2026",
+  "amparoLegal": {
+    "codigo": 1,
+    "descricao": "pregão: modalidade de licitação obrigatória para aquisição de bens e serviços comuns",
+    "nome": "Lei 14.133/2021, Art. 28, I"
+  },
   "anoCompra": 2026,
-  "sequencialCompra": 96,
-  "numeroCompra": "79",
-  "processo": "79",
-  "objetoCompra": "Registro de Preços para a contratação de serviço de segurança da informação",
-  "informacaoComplementar": "",
+  "dataAberturaProposta": "2026-12-15T08:00:00",
+  "dataAtualizacao": "2026-12-15T04:04:03",
+  "dataAtualizacaoGlobal": "2026-12-15T04:04:03",
+  "dataEncerramentoProposta": "2027-01-07T10:00:00",
+  "dataInclusao": "2026-09-22T04:00:22",
+  "dataPublicacaoPncp": "2026-09-22T04:00:22",
+  "emendaParlamentar": null,
+  "fontesOrcamentarias": [
+    {
+      "codigo": 4,
+      "nome": "Federal",
+      "descricao": "Recurso orçamentário federal disponível e devidamente vinculado à despesa que será realizada.",
+      "dataInclusao": "2026-09-22T04:00:23"
+    }
+  ],
+  "informacaoComplementar": null,
+  "justificativaPresencial": null,
+  "linkProcessoEletronico": "https://sei.trf3.jus.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0",
+  "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09002905000792026",
   "modalidadeId": 6,
   "modalidadeNome": "Pregão - Eletrônico",
+  "modoDisputaId": 1,
   "modoDisputaNome": "Aberto",
-  "situacaoCompraNome": "Divulgada no PNCP",
-  "valorTotalEstimado": 69299261.46,
-  "valorTotalHomologado": null,
-  "dataPublicacaoPncp": "2026-09-22T04:00:22.674520",
-  "dataAberturaProposta": "2026-12-15T08:00",
-  "dataEncerramentoProposta": "2027-01-07T10:00",
+  "numeroCompra": "79",
+  "numeroControlePNCP": "59949362000176-1-000096/2026",
+  "objetoCompra": "Registro de Preços para a contratação de serviço de segurança da informação",
   "orgaoEntidade": {
     "cnpj": "59949362000176",
-    "razaoSocial": "TRIBUNAL REGIONAL FEDERAL 3 REGIAO",
     "esferaId": "F",
-    "poderId": "J"
+    "poderId": "J",
+    "razaoSocial": "TRIBUNAL REGIONAL FEDERAL 3 REGIAO"
   },
-  "unidadeOrgao": {
-    "ufSigla": "SP",
-    "municipioNome": "São Paulo",
-    "codigoUnidade": "090029",
-    "nomeUnidade": "TRIBUNAL REGIONAL FEDERAL DA 3A.REGIAO"
-  },
+  "orgaoSubRogado": null,
+  "processo": "0000653-28.2026.4.03.8000",
+  "sequencialCompra": 96,
+  "situacaoCompraId": 1,
+  "situacaoCompraNome": "Divulgada no PNCP",
   "srp": true,
-  "linkSistemaOrigem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09002905000792026",
-  "linkProcessoEletronico": "https://sei.trf3.jus.br/sei/controlador_externo.php?acao=usuario_externo_logar&id_orgao_acesso_externo=0"
+  "tipoInstrumentoConvocatorioCodigo": 1,
+  "tipoInstrumentoConvocatorioNome": "Edital",
+  "unidadeOrgao": {
+    "codigoIbge": "3550308",
+    "codigoUnidade": "090029",
+    "municipioNome": "São Paulo",
+    "nomeUnidade": "TRIBUNAL REGIONAL FEDERAL DA 3A.REGIAO",
+    "ufNome": "São Paulo",
+    "ufSigla": "SP"
+  },
+  "unidadeSubRogada": null,
+  "usuarioNome": "Compras.gov.br",
+  "valorTotalEstimado": 69299261.46,
+  "valorTotalHomologado": null
 }
